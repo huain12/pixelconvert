@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://huain12.github.io/pixelconvert/sitemap.xml
